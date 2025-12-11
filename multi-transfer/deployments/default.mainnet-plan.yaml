@@ -1,0 +1,18 @@
+---
+id: 0
+name: Mainnet deployment
+network: mainnet
+stacks-node: "https://api.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoin.blockstack.com:8332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: multi-transfer
+            expected-sender: SP8HBMTS9W9Y1QFCT580W0F5212BZ7R74RB00375
+            cost: 153290121
+            path: contracts/multi-transfer.clar
+            anchor-block-only: true
+            clarity-version: 4
+      epoch: "3.3"
